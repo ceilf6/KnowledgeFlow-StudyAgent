@@ -168,11 +168,6 @@ test('contract-guard.yml targets main and calls contract:gitnexus', () => {
   assert.ok(content.includes('npm run contract:gitnexus'));
 });
 
-test('repo-guard.yml targets main', () => {
-  const content = readRootFile('.github/workflows/repo-guard.yml');
-  assert.ok(content.includes('branches: [main]'));
-});
-
 test('CONTRIBUTING.md exists', () => {
   assert.ok(existsSync(resolve(root, 'CONTRIBUTING.md')));
 });

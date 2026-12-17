@@ -9,7 +9,7 @@ The workflow is adapted from FrontAgent-app's OSS Harness, scoped to open-source
 - Keep work small, reviewable, and independently verifiable.
 - Make authority documents explicit before code changes.
 - Require impact evidence before risky edits and before final review.
-- Keep local gates, CI, Contract Guard, Repo Guard, and maintainer review aligned.
+- Keep local gates, CI, Contract Guard, and maintainer review aligned.
 - Preserve maintainer judgment as the final merge-readiness authority.
 
 ## Authority Order
@@ -102,7 +102,7 @@ Open PRs to `main`. Link the issue, discussion, or explain why the PR stands alo
 
 ### 7. CI, Review, And Merge Readiness
 
-Wait for CI, Contract Guard, Repo Guard, and maintainer feedback. Treat CI and Contract Guard as minimum required checks. Treat Repo Guard as advisory review-assist. Address actionable review comments with follow-up commits. Rerun relevant gates after follow-up changes. Let maintainers decide merge readiness through normal GitHub review and branch protection.
+Wait for CI, Contract Guard, and maintainer feedback. Treat CI and Contract Guard as minimum required checks. Address actionable review comments with follow-up commits. Rerun relevant gates after follow-up changes. Let maintainers decide merge readiness through normal GitHub review and branch protection.
 
 **Gate:** Merge only through maintainer judgment and standard GitHub controls.
 
@@ -135,5 +135,4 @@ also check whether to update:
 
 - Keep workflow YAML thin by invoking named package scripts.
 - Keep Contract Guard focused on critical skeleton changes and structured impact summaries.
-- Keep Repo Guard advisory, not a merge authority.
 - Do not change Harness policy without synchronized docs, scripts, and tests.

@@ -1,6 +1,6 @@
 # Contributing To KnowledgeFlow StudyAgent
 
-Thanks for helping improve KnowledgeFlow StudyAgent. This repository uses a lightweight OSS Harness: local quality gates, contract checks, CI, Repo Guard advisory review, and maintainer review. It does not use training-camp claim, score, progress-ledger, timeout-close, or auto-merge commands.
+Thanks for helping improve KnowledgeFlow StudyAgent. This repository uses a lightweight OSS Harness: local quality gates, contract checks, CI, and maintainer review. It does not use training-camp claim, score, progress-ledger, timeout-close, or auto-merge commands.
 
 ## Setup
 
@@ -70,4 +70,4 @@ If the documents conflict, ask maintainers instead of silently choosing a new ar
 
 ## Security
 
-Do not paste secrets into issues, PRs, tests, or screenshots. Workflows for fork PRs must not execute untrusted code with write tokens. Repo Guard is advisory; maintainers still decide merges.
+Do not paste secrets into issues, PRs, tests, or screenshots. Workflows for fork PRs must not execute untrusted code with write tokens. Maintainers decide merges.
